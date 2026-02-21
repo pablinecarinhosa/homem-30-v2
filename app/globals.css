@@ -1,0 +1,76 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Article content - legibilidade para textos longos */
+.article-content {
+  @apply text-slate-300 leading-relaxed;
+}
+
+.article-content p {
+  @apply mb-4;
+}
+
+.article-content h2 {
+  @apply mt-8 mb-4 text-xl font-semibold text-white sm:text-2xl;
+}
+
+.article-content ul {
+  @apply mb-4 list-disc pl-6 space-y-2;
+}
+
+.article-content ol,
+.article-content ol.numbered-list {
+  @apply mb-4 list-decimal pl-6 space-y-3;
+}
+
+.article-content li {
+  @apply text-slate-400;
+}
+
+.article-content strong {
+  @apply font-semibold text-slate-200;
+}
+
+.article-content a {
+  @apply text-blue-400 underline underline-offset-2 hover:text-blue-300;
+}
+
+/* FAQ – elegante e legível */
+.article-content .faq-section {
+  @apply mt-12 rounded-2xl border border-slate-800 bg-slate-900/50 p-6 sm:p-8;
+}
+
+.article-content .faq-section h2 {
+  @apply mt-0 mb-6 border-b border-slate-700 pb-4 text-xl font-semibold text-white;
+}
+
+.article-content .faq-item {
+  @apply border-b border-slate-800 py-5 last:border-0 last:pb-0;
+}
+
+.article-content .faq-question {
+  @apply mb-2 text-base font-semibold text-white sm:text-lg;
+}
+
+.article-content .faq-answer {
+  @apply text-slate-400 leading-relaxed;
+}
